@@ -1,0 +1,25 @@
+hour,hour_label,time_of_day
+1,12 AM to 1 AM,Other
+2,1 AM to 2 AM,Other
+3,2 AM to 3 AM,Other
+4,3 AM to 4 AM,Other
+5,4 AM to 5 AM,Other
+6,5 AM to 6 AM,Other
+7,6 AM to 7 AM,Other
+8,7 AM to 8 AM,Other
+9,8 AM to 9 AM,Midday
+10,9 AM to 10 AM,Midday
+11,10 AM to 11 AM,Midday
+12,11 AM to 12 PM,Midday
+13,12 PM to 1 PM,Midday
+14,1 PM to 2 PM,Midday
+15,2 PM to 3 PM,Midday
+16,3 PM to 4 PM,Midday
+17,4 PM to 5 PM,Other
+18,5 PM to 6 PM,Evening
+19,6 PM to 7 PM,Evening
+20,7 PM to 8 PM,Evening
+21,8 PM to 9 PM,Evening
+22,9 PM to 10 PM,Evening
+23,10 PM to 11 PM,Other
+24,11 PM to 12 AM,Other
