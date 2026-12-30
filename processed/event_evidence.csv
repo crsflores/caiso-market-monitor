@@ -1,0 +1,21 @@
+day,measure,on_the_day,month_median,rank,days
+2026-08-26,"highest evening demand, MW",46832.0,40965.0,1,31
+2026-08-26,"gas price, south, $/MMBtu",8.53,7.86,3,31
+2026-08-26,"gas price, north, $/MMBtu",5.21,4.6,1,31
+2026-08-26,"wind forecast, all hours, MW",2689.16,2714.07,18,31
+2026-08-26,"solar forecast, all hours, MW",7847.58,7884.79,17,31
+2026-08-26,"south solar and wind forecast, midday, MW",16813.94,16447.57,14,31
+2026-08-26,"demand above forecast, hour ending 22, MW",909.12,486.05,5,31
+2026-10-05,"highest evening demand, MW",46224.0,29369.0,1,31
+2026-10-05,"gas price, south, $/MMBtu",8.59,7.59,1,31
+2026-10-05,"gas price, north, $/MMBtu",5.25,5.11,5,31
+2026-10-05,"wind forecast, all hours, MW",526.94,1848.72,31,31
+2026-10-05,"solar forecast, all hours, MW",6768.61,6092.14,7,31
+2026-10-05,"south solar and wind forecast, midday, MW",15625.77,15625.77,16,31
+2026-10-05,"demand above forecast, hour ending 19, MW",-1668.64,-368.28,28,31
+2026-11-20,"highest evening demand, MW",27508.0,27620.5,17,30
+2026-11-20,"gas price, south, $/MMBtu",7.58,7.4,2,30
+2026-11-20,"gas price, north, $/MMBtu",4.88,4.86,10,30
+2026-11-20,"wind forecast, all hours, MW",5011.14,1913.16,1,30
+2026-11-20,"solar forecast, all hours, MW",5028.25,4758.12,12,30
+2026-11-20,"south solar and wind forecast, midday, MW",18418.23,13388.51,1,30
